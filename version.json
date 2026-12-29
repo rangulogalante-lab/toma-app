@@ -1,0 +1,8 @@
+{
+    "codigo":  5,
+    "nombre":  "2.2.0",
+    "archivo":  "Toma.apk",
+    "bytes":  74178387,
+    "sha256":  "07b255643973f5302e9fc8077f03db7dc8cb2bba429a61b57efe2137975c02b7",
+    "novedades":  "Captura de los dedos y del giro de la muñeca, cuerpo más preciso y arreglo de los avisos de encuadre, que se quedaban parados."
+}
